@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>AI Inspired | Data Analytics</title>
+<style>
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:#FFF9EB;color:#1a1a1a;font-family:Georgia,"Times New Roman",serif;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+  a{-webkit-tap-highlight-color:transparent}
+  .top{background:#0F5499;color:#fff;padding:12px 20px;font-family:Arial,Helvetica,sans-serif;font-size:13px;letter-spacing:1.2px;text-align:center}
+  .top b{color:#FFD400}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px}
+  .header{padding-top:32px}
+  .kicker{font-family:Arial,Helvetica,sans-serif;color:#990F3D;font-weight:700;font-size:13px;letter-spacing:1px;text-transform:uppercase}
+  h1{font-size:clamp(32px,6vw,46px);line-height:1.08;margin:12px 0 16px;font-weight:700;letter-spacing:-.01em}
+  .standfirst{font-size:clamp(19px,3vw,22px);line-height:1.5;color:#333;margin:0}
+  .meta{font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1.6;color:#666;border-top:1px solid #ddd;border-bottom:1px solid #ddd;padding:10px 0;margin:22px 0 8px}
+  .meta span{color:#0F5499;font-weight:700}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-bottom:2px solid #1a1a1a;margin:18px 0 6px}
+  .stat{padding:14px 14px 16px 0}
+  .stat + .stat{border-left:1px solid #e0d3ae;padding-left:16px}
+  .stat .num{font-family:Arial,Helvetica,sans-serif;font-size:clamp(30px,6vw,44px);font-weight:700;color:#0F5499;line-height:1}
+  .stat:nth-child(3) .num{color:#990F3D}
+  .stat .lab{font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1.4;color:#555;margin-top:6px}
+  .article{padding-bottom:44px}
+  figure.chart-box{background:#fff;border:1px solid #e5d9b8;padding:20px;margin:24px 0}
+  .chart-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  .chart-grid svg{width:100%;height:auto;display:block}
+  figcaption{font-family:Arial,Helvetica,sans-serif;font-size:12.5px;line-height:1.55;color:#666;margin-top:14px;border-top:1px solid #eee3c4;padding-top:10px}
+  h2{font-family:Arial,Helvetica,sans-serif;font-size:22px;line-height:1.25;margin:36px 0 12px}
+  p{font-size:18px;line-height:1.65;margin:0 0 16px}
+  .callout{background:#fff;border-left:4px solid #990F3D;padding:18px 20px;margin:26px 0;font-size:19px;line-height:1.55}
+  .callout cite{display:block;font-family:Arial,Helvetica,sans-serif;font-style:normal;font-size:13px;color:#990F3D;font-weight:700;margin-top:8px}
+  .key{font-family:Arial,Helvetica,sans-serif;background:#0F5499;color:#fff;padding:20px 22px;border-radius:6px;margin:28px 0}
+  .key b.title{font-size:17px}
+  .key ul{margin:10px 0 0;padding-left:20px}
+  .key li{margin:10px 0;line-height:1.55;font-size:15.5px}
+  .method{font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1.6;color:#666;margin-top:28px}
+  .post-list{border-top:2px solid #1a1a1a;margin-top:42px}
+  .post{border-bottom:1px solid #ddd;padding:8px 0 16px;display:flex;gap:16px;align-items:flex-start}
+  .post .date{font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:700;color:#990F3D;min-width:92px;padding-top:14px}
+  .post a{display:inline-block;font-size:20px;line-height:1.35;color:#1a1a1a;text-decoration:none;font-weight:700;padding:8px 0 4px}
+  .post a:hover,.post a:focus-visible{color:#0F5499;text-decoration:underline}
+  .post .sub{font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.5;color:#666}
+  .footer{background:#1a1a1a;color:#fff;text-align:center;padding:22px 20px calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1.7}
+  .footer a{color:#FFD400;display:inline-block;padding:6px 4px}
+  @media (max-width:640px){
+    .wrap{padding:0 18px}
+    .header{padding-top:24px}
+    .chart-grid{grid-template-columns:1fr;gap:8px}
+    figure.chart-box{padding:16px 14px}
+    .stats{grid-template-columns:1fr 1fr 1fr}
+    .stat{padding-right:8px}
+    .stat + .stat{padding-left:10px}
+    .stat .lab{font-size:12px}
+    .post{flex-direction:column;gap:0}
+    .post .date{padding-top:10px}
+    p{font-size:17.5px}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+<div class="top"><b>AI INSPIRED</b> &nbsp;|&nbsp; DATA ANALYTICS &nbsp;|&nbsp; DAILY INSIGHT</div>
+
+<header class="wrap header">
+  <div class="kicker">Data Analytics • 26 December 2026</div>
+  <h1>Bigger firms don’t have fewer AI problems — they have more. And it’s not the tech, it’s the people.</h1>
+  <p class="standfirst">39% of UK firms using AI have hit a problem. The headline hides the real story: technical failures are flat across sizes. People problems explode as firms grow.</p>
+  <div class="meta">By <span>AI Inspired — Agent Team</span> &nbsp;|&nbsp; Source: British Chambers of Commerce + University of Essex, 22 Dec 2026, n=829 &nbsp;|&nbsp; 4 min read</div>
+  <div class="stats" aria-label="Key figures">
+    <div class="stat"><div class="num">39%</div><div class="lab">of firms using AI report at least one problem</div></div>
+    <div class="stat"><div class="num">25%</div><div class="lab">report inaccurate outputs — the biggest single complaint</div></div>
+    <div class="stat"><div class="num">2.7×</div><div class="lab">jump in people / process problems, small firms to 250+</div></div>
+  </div>
+</header>
+
+<main class="wrap article">
+  <figure class="chart-box">
+    <div class="chart-grid">
+      <!-- Left: overall problem rates (exact totals from the study) -->
+      <svg viewBox="0 0 420 316" role="img" aria-label="Bar chart: 39 percent of firms report any AI problem, 30 percent technical problems, 25 percent inaccurate outputs, 24 percent organisational problems.">
+        <text x="0" y="20" font-family="Arial" font-size="16" font-weight="700" fill="#1a1a1a">Problems reported, all firms</text>
+        <text x="0" y="40" font-family="Arial" font-size="12" fill="#666">Share of UK employers already using AI</text>
+        <!-- scale: 0–40%, plot x 0–340, 8.5px per point -->
+        <g font-family="Arial" font-size="13" fill="#333">
+          <text x="0" y="72">Any problem</text>
+          <rect x="0" y="80" width="331.5" height="22" fill="#0F5499"/>
+          <text x="338" y="96" font-weight="700" fill="#0F5499">39%</text>
+
+          <text x="0" y="128">Technical problems</text>
+          <rect x="0" y="136" width="255" height="22" fill="#4a86b8"/>
+          <text x="262" y="152" font-weight="700" fill="#0F5499">30%</text>
+
+          <text x="0" y="184">Inaccurate outputs</text>
+          <rect x="0" y="192" width="212.5" height="22" fill="#7aa7c9"/>
+          <text x="220" y="208" font-weight="700" fill="#0F5499">25%</text>
+
+          <text x="0" y="240">Organisational problems</text>
+          <rect x="0" y="248" width="204" height="22" fill="#990F3D"/>
+          <text x="211" y="264" font-weight="700" fill="#990F3D">24%</text>
+        </g>
+        <line x1="0" y1="286" x2="340" y2="286" stroke="#ccc"/>
+        <g font-family="Arial" font-size="11" fill="#888">
+          <text x="0" y="304">0%</text>
+          <text x="162" y="304">20%</text>
+          <text x="322" y="304">40%</text>
+        </g>
+      </svg>
+
+      <!-- Right: people/process problems by firm size (reported endpoints only) -->
+      <svg viewBox="0 0 420 316" role="img" aria-label="Bar chart: people and process problems are reported by 13 percent of firms with fewer than 10 staff, and 35 percent of firms with 250 or more staff.">
+        <text x="0" y="20" font-family="Arial" font-size="16" font-weight="700" fill="#1a1a1a">People / process problems</text>
+        <text x="0" y="40" font-family="Arial" font-size="12" fill="#666">By firm size — reported endpoints</text>
+        <!-- scale: 0–40%, baseline y=270, 5px per point -->
+        <g stroke="#eee3c4">
+          <line x1="52" y1="270" x2="400" y2="270"/>
+          <line x1="52" y1="220" x2="400" y2="220"/>
+          <line x1="52" y1="170" x2="400" y2="170"/>
+          <line x1="52" y1="120" x2="400" y2="120"/>
+          <line x1="52" y1="70" x2="400" y2="70"/>
+        </g>
+        <g font-family="Arial" font-size="11" fill="#888" text-anchor="end">
+          <text x="44" y="274">0%</text>
+          <text x="44" y="224">10%</text>
+          <text x="44" y="174">20%</text>
+          <text x="44" y="124">30%</text>
+          <text x="44" y="74">40%</text>
+        </g>
+        <rect x="110" y="205" width="84" height="65" fill="#c98aa0"/>
+        <rect x="268" y="95" width="84" height="175" fill="#990F3D"/>
+        <g font-family="Arial" text-anchor="middle">
+          <text x="152" y="192" font-size="20" font-weight="700" fill="#990F3D">13%</text>
+          <text x="310" y="82" font-size="20" font-weight="700" fill="#990F3D">35%</text>
+          <text x="152" y="292" font-size="13" fill="#333">&lt;10 staff</text>
+          <text x="310" y="292" font-size="13" fill="#333">250+ staff</text>
+          <text x="231" y="150" font-size="15" font-weight="700" fill="#1a1a1a">2.7×</text>
+        </g>
+        <path d="M196 198 L262 108" stroke="#1a1a1a" stroke-width="1.5" stroke-dasharray="4 4" fill="none"/>
+      </svg>
+    </div>
+    <figcaption>Left: problem rates across all 829 firms in the study. Right: people / process problems at the two firm sizes the study reports — fewer than 10 staff, and 250 or more. Only reported figures are plotted; no size bands are estimated.</figcaption>
+  </figure>
+
+  <p><b>The headline:</b> 39% of UK employers already using AI report at least one problem. Almost a third (30%) report technical problems. Nearly a quarter (24%) report organisational problems.</p>
+  <p>That sounds like a technology problem. It isn’t.</p>
+
+  <h2>1. The flip: accuracy vs people</h2>
+  <p><b>Inaccurate outputs</b> — the single biggest complaint at 25% — hits firms of every size. Small firms get wrong answers. Big firms get wrong answers. The model doesn’t care how big you are.</p>
+  <p><b>People / process problems</b> are completely different. Only 13% of firms with fewer than 10 staff report them. In firms with 250+ staff, it’s 35%. That’s a 2.7x jump.</p>
+
+  <blockquote class="callout">“Technical problems affect firms of every size. Organisational problems are more common in larger firms.”<cite>— BCC / University of Essex</cite></blockquote>
+
+  <h2>2. Why bigger is harder</h2>
+  <p>A 5-person firm can change a workflow in an afternoon. A 500-person firm has approvals, training, legacy systems, different teams using AI in different ways, and staff who fear being replaced. AI exposes the workflow debt that was already there.</p>
+  <p>That is why the same study finds larger firms and deeper AI users ask for skills and change management — while smaller firms ask for better data and governance.</p>
+
+  <h2>3. The cost: −11 points on ROI</h2>
+  <p>Firms with technical problems were <b>11 percentage points less likely</b> to say they met their AI investment targets. In other words, unreliable outputs don’t just annoy people — they kill the business case for AI.</p>
+
+  <div class="key">
+    <b class="title">What to do Monday morning:</b>
+    <ul>
+      <li><b>If you’re small (&lt;10):</b> Check the output. Add one human check before any AI output goes to a customer.</li>
+      <li><b>If you’re big (250+):</b> Fix the workflow. Pick ONE core process, retrain the team, and redesign who approves what.</li>
+      <li><b>For everyone:</b> Track accuracy + adoption, not just usage. Usage is vanity, accuracy is ROI.</li>
+    </ul>
+  </div>
+
+  <h2>4. The wider context</h2>
+  <p>The OECD’s Global Survey on AI (11 Dec 2026, 62 countries) found the same pattern globally: 60–75% of adults use generative AI, but only 6% use it daily at work, and only 20% use it for core tasks. Broad, but shallow.</p>
+  <p>The UK story is not “AI doesn’t work.” It’s “AI works, but work hasn’t changed around it yet.”</p>
+
+  <p class="method">Method: BCC Business Survey, Oct–Nov 2026. 829 employers already using AI. Analysis: <i>Frictions after AI adoption: Evidence from UK Firms</i>. Chart plots the study’s reported totals and firm-size endpoints only.</p>
+
+  <section class="post-list" aria-label="Latest Data Analytics posts">
+    <h2>Latest Data Analytics Posts</h2>
+    <div class="post">
+      <div class="date">26 DEC 2026</div>
+      <div>
+        <a href="#top">Bigger firms = more AI problems — people, not tech</a>
+        <div class="sub">BCC + Essex: 39% hit problems, people problems 13% → 35%</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">AI INSPIRED • Daily Quote 5:00 AM • Frankly Speaking! 11:00 AM • Data Analytics 3:30 PM UK • <a href="https://github.com/SankarNag23/AI-Inspired">GitHub</a></footer>
+</body>
+</html>
